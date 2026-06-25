@@ -1,0 +1,14 @@
+{
+  "type": "record",
+  "name": "WalletDeductionCommand",
+  "namespace": "com.smoothswitch.wallet",
+  "fields": [
+    { "name": "command_id",       "type": "string" },
+    { "name": "user_id",          "type": "string" },
+    { "name": "mno_id",           "type": "string" },
+    { "name": "amount_mb",        "type": "long" },
+    { "name": "session_id",       "type": "string" },
+    { "name": "idempotency_key",  "type": "string" },
+    { "name": "created_at",       "type": "long" }
+  ]
+}

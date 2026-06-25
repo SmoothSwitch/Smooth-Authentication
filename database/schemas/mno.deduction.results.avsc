@@ -1,0 +1,12 @@
+{
+  "type": "record",
+  "name": "MnoDeductionResult",
+  "namespace": "com.smoothswitch.mno",
+  "fields": [
+    { "name": "command_id",   "type": "string" },
+    { "name": "success",      "type": "boolean" },
+    { "name": "mno_tx_id",   "type": ["null", "string"], "default": null },
+    { "name": "error_code",   "type": ["null", "string"], "default": null },
+    { "name": "processed_at", "type": "long" }
+  ]
+}
