@@ -1,0 +1,14 @@
+{
+  "type": "record",
+  "name": "NotificationRequest",
+  "namespace": "com.smoothswitch.notifications",
+  "fields": [
+    { "name": "notification_id", "type": "string" },
+    { "name": "user_id",         "type": "string" },
+    { "name": "channel",         "type": { "type": "array", "items": "string" } },
+    { "name": "template_id",     "type": "string" },
+    { "name": "params_json",     "type": ["null", "string"], "default": null },
+    { "name": "priority",        "type": { "type": "enum", "name": "Priority", "symbols": ["critical", "standard"] } },
+    { "name": "created_at",      "type": "long" }
+  ]
+}

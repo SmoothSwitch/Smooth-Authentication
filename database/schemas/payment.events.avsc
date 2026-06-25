@@ -1,0 +1,15 @@
+{
+  "type": "record",
+  "name": "PaymentEvent",
+  "namespace": "com.smoothswitch.payments",
+  "fields": [
+    { "name": "intent_id",    "type": "string" },
+    { "name": "user_id",      "type": "string" },
+    { "name": "amount",       "type": "long" },
+    { "name": "currency",     "type": "string" },
+    { "name": "status",       "type": { "type": "enum", "name": "PaymentStatus", "symbols": ["succeeded", "failed", "refunded"] } },
+    { "name": "gateway_ref",  "type": "string" },
+    { "name": "method",       "type": { "type": "enum", "name": "PaymentMethod", "symbols": ["card", "bank_transfer", "mpesa", "airtel_money", "wallet"] } },
+    { "name": "timestamp",    "type": "long" }
+  ]
+}
